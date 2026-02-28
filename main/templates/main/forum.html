@@ -1,0 +1,66 @@
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}<title>Форум</title>{% endblock %}
+
+{% block content %}
+<style>
+    .features {
+        width: 550px; /* Устанавливаем ширину формы */
+        margin: 0 auto; /* Центрируем форму */
+    }
+
+    .form-control {
+        width: calc(100% - 16px); /* Ширина с учетом внутренних отступов */
+        padding: 8px; /* Внутренние отступы */
+        margin-bottom: -2px; /* Внешние отступы снизу */
+        box-sizing: border-box; /* Учитываем внутренние отступы и границы в размере элемента */
+        border: 1px solid #ccc; /* Граница элемента */
+        border-radius: 4; /* Устанавливаем радиус границы в 0, чтобы кнопки были квадратными */
+    }
+
+    input[type="date"],
+    input[type="time"] {
+        width: calc(100% - 16px); /* Ширина с учетом внутренних отступов */
+        padding: 8px; /* Внутренние отступы */
+        margin-bottom: -2px; /* Внешние отступы снизу */
+        box-sizing: border-box; /* Учитываем внутренние отступы и границы в размере элемента */
+        border: 1px solid #ccc; /* Граница элемента */
+        border-radius: 0; /* Устанавливаем радиус границы в 0, чтобы кнопки были квадратными */
+    }
+
+        .submit-button {
+        background-color: green;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        display: block; /* Делаем кнопку блочным элементом */
+        margin: 0 auto; /* Центрируем кнопку по горизонтали */
+}
+    }
+
+.submit-button:hover,
+.submit-button:focus {
+    background-color: darkgreen; /* Цвет фона при наведении курсора и фокусе */
+}
+
+    .submit-button:hover {
+        background-color: darkgreen;
+    }
+</style>
+
+<div class="features">
+<h1 style="text-align: center; font-size: 24px; margin-left: -35px; margin-bottom: 20px;">Форма по добавлению статьи</h1>
+    <form method="post">
+        <input type="text" placeholder="Название статьи" class="form-control"><br>
+        <input type="text" placeholder="Анонс статьи" class="form-control"><br>
+        <textarea class="form-control" placeholder="Текст статьи"></textarea><br>
+        <input type="date" class="form-control"><br>
+        <input type="time" class="form-control"><br>
+        <button type="submit" class="submit-button">Отправить</button>
+    </form>
+</div>
+{% endblock %}
