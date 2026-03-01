@@ -12,34 +12,35 @@
 • ────── ୨ৎ ────── •
 </p>
 
-## 💗 О проекте
+## 💗 About the Project
 
-Привет! ૮꒰ ˶• ༝ •˶꒱ა  
-Это мой первый веб-проект, созданный с использованием Django в процессе обучения веб-разработке.
+Hello! ૮꒰ ˶• ༝ •˶꒱ა  
 
-Сайт представляет собой практическую работу, в которой реализованы базовые функции веб-разработки, включая шаблоны HTML, стили CSS и взаимодействие с серверной логикой.
+This is my first web project developed using Django during the learning process of web development. Developed in Pycharm.
 
----
-
-## 🌷 Возможности проекта
-
-💌 Регистрация пользователей  
-🎀 Использование шаблонов HTML  
-🦋 Стилизация страниц через CSS  
-✨ Применение Bootstrap  
-🌸 Работа с базой данных SQLite  
+The website is a practical training project that implements basic web development functionality, including HTML templates, CSS styling, and server-side logic interaction.
 
 ---
 
-## 🌼 Цель проекта
+## 🌷 Features
 
-Проект создан для практики backend-разработки и закрепления навыков создания веб-приложений.
-
-Он демонстрирует базовые принципы построения Django-сайтов и может использоваться как учебное портфолио.
+💌 User registration system  
+🎀 HTML template usage  
+🦋 Page styling using CSS  
+✨ Bootstrap framework integration  
+🌸 SQLite database usage  
 
 ---
 
-## 🧸 Как запустить проект
+## 🌼 Project Purpose
+
+This project was created to practice backend development and strengthen fundamental web development skills.
+
+It demonstrates the basic structure of a Django website and can be used as a learning portfolio project.
+
+---
+
+## 🧸 How to Run the Project
 
 ```bash
 git clone https://github.com/tynasien/first-django-website.git
@@ -52,12 +53,14 @@ pip install -r requirements.txt
 
 python manage.py migrate
 python manage.py runserver
+
 ```
 ---
-## 🌙 Статус проекта
 
-✨ Проект был создан специально для учебной практики на 1 курсе и в дальнейшем развитие не продолжается.
+## 🌙 Project Status
+
+✨ This project was created as a learning experiment in the first year of study and is not planned for further development.
 
 ---
 
-## 💝 Автор - Тина Исабек
+## 💝 Author - Tina Issabek
