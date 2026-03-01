@@ -40,6 +40,21 @@ It demonstrates the basic structure of a Django website and can be used as a lea
 
 ---
 
+## 📸 Screenshots
+
+### Home Page
+<img src="screenshotes/menu.jpeg" width="400">
+
+### Movies Page
+<img src="screenshotes/menu1.jpeg" width="400">
+<img src="screenshotes/witcher2.jpeg" width="400">
+<img src="screenshotes/witcher3.jpeg" width="400">
+
+### Registration Page
+<img src="screenshotes/registration.jpeg" width="400">
+
+---
+
 ## 🧸 How to Run the Project
 
 ```bash
